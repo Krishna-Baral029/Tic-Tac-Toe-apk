@@ -7,3 +7,6 @@ It aims to have the following features:
 - 🔊 Sound effects for game events
 - 🤖 Three difficulty levels bot (Easy, Medium, Insane)
 - 📱 Compatible with Android 10+ devices
+
+
+Directly Download the apk from: "apkfilesbykrish029.netlify.app"
